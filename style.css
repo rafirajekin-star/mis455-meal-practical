@@ -194,3 +194,92 @@ body {
         height: 220px;
     }
 }
+
+/* Updated colour palette */
+
+body {
+    color: #263c51;
+    background-color: #f3f6fb;
+}
+
+.header {
+    background: linear-gradient(120deg, #142c46, #23586a);
+}
+
+.eyebrow {
+    color: #ffd392;
+}
+
+.header-text {
+    color: #dce9f3;
+}
+
+.search-panel,
+.meal-card {
+    background-color: white;
+    border-color: #d9e3ee;
+    box-shadow: 0 8px 26px rgba(20, 44, 70, 0.08);
+}
+
+.form-label,
+.results-title,
+.meal-title,
+.meal-body h4 {
+    color: #17344f;
+}
+
+.form-control {
+    color: #17344f;
+    background-color: #fbfdff;
+    border-color: #bdcede;
+}
+
+.form-control:focus {
+    border-color: #c94b25;
+    box-shadow: 0 0 0 3px rgba(201, 75, 37, 0.15);
+}
+
+.search-button,
+.search-button:disabled {
+    background-color: #c94b25;
+    border-color: #c94b25;
+    color: white;
+}
+
+.search-button:hover,
+.search-button:focus-visible {
+    background-color: #af3c1b;
+    border-color: #af3c1b;
+    color: white;
+}
+
+.meal-id {
+    color: #a74425;
+}
+
+.meal-name,
+#message {
+    color: #52677c;
+}
+
+.instructions {
+    color: #36485b;
+}
+
+.show-all-button {
+    background-color: #173b55;
+    border-color: #173b55;
+    color: white;
+}
+
+.show-all-button:hover,
+.show-all-button:focus-visible {
+    background-color: #245c70;
+    border-color: #245c70;
+    color: white;
+}
+
+.footer {
+    background-color: #10263b;
+    color: #dce7f1;
+}
