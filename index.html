@@ -12,79 +12,94 @@
         rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
         crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="bg-dark text-white py-4">
+    <header class="header">
         <div class="container">
-            <p>MIS455 PRACTICAL</p>
+            <p class="eyebrow">MIS455 PRACTICAL</p>
             <h1>Meal Finder</h1>
-            <p>Search for a meal and discover its cooking instructions.</p>
+            <p class="header-text">
+                Search for a meal and discover its cooking instructions.
+            </p>
         </div>
     </header>
 
-    <div class="container py-4">
+    <div class="container page-content">
 
-        <div class="row g-3">
+        <div class="search-panel">
+            <div class="row g-3 align-items-end">
 
-            <div class="col-md-8">
-                <label for="mealBox" class="form-label">Meal name</label>
+                <div class="col-md-7">
+                    <label for="mealBox" class="form-label">
+                        Meal name
+                    </label>
 
-                <input
-                    type="text"
-                    id="mealBox"
-                    class="form-control"
-                    placeholder="e.g. chicken">
+                    <input
+                        type="text"
+                        id="mealBox"
+                        class="form-control"
+                        placeholder="e.g. chicken"
+                        required>
+                </div>
+
+                <div class="col-md-3">
+                    <label for="countBox" class="form-label">
+                        How many results?
+                    </label>
+
+                    <input
+                        type="number"
+                        id="countBox"
+                        class="form-control"
+                        min="1"
+                        step="1"
+                        placeholder="e.g. 3"
+                        required>
+                </div>
+
+                <div class="col-md-2 d-grid">
+                    <button
+                        type="button"
+                        id="searchButton"
+                        class="btn search-button"
+                        onclick="connect()">
+                        Search Meals
+                    </button>
+                </div>
+
             </div>
-
-            <div class="col-md-4">
-                <label for="countBox" class="form-label">
-                    How many results?
-                </label>
-
-                <input
-                    type="number"
-                    id="countBox"
-                    class="form-control"
-                    min="1"
-                    step="1"
-                    placeholder="e.g. 3">
-            </div>
-
         </div>
 
-        <button
-            type="button"
-            id="searchButton"
-            class="btn btn-dark mt-3">
-            Search Meals
-        </button>
-
-        <h2 class="mt-4">Search Results</h2>
+        <h2 class="results-title">Search Results</h2>
 
         <p id="message" role="status">
             Search for a meal to get started.
         </p>
 
-        <div id="showArea" class="row g-4"></div>
+        <div id="showArea"></div>
 
-        <button
-            type="button"
-            id="showAllButton"
-            class="btn btn-dark mt-4"
-            hidden>
-            SHOW ALL
-        </button>
+        <div class="show-all-area">
+            <button
+                type="button"
+                id="showAllButton"
+                class="btn show-all-button"
+                onclick="showAll()"
+                hidden>
+                SHOW ALL
+            </button>
+        </div>
 
     </div>
 
-    <footer class="bg-dark text-white text-center py-3">
-        <p class="mb-0">
-            MIS455 Practical | Meal data from TheMealDB
-        </p>
+    <footer class="footer">
+        <p>MIS455 Practical | Meal data from TheMealDB</p>
     </footer>
 
-</body>
+    <script src="script.js"></script>
 
+</body>
 </html>
