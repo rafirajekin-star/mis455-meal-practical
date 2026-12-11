@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meal Finder</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+</head>
+
+<body>
+
+    <header class="bg-dark text-white py-4">
+        <div class="container">
+            <p>MIS455 PRACTICAL</p>
+            <h1>Meal Finder</h1>
+            <p>Search for a meal and discover its cooking instructions.</p>
+        </div>
+    </header>
+
+    <div class="container py-4">
+
+        <div class="row g-3">
+
+            <div class="col-md-8">
+                <label for="mealBox" class="form-label">Meal name</label>
+
+                <input
+                    type="text"
+                    id="mealBox"
+                    class="form-control"
+                    placeholder="e.g. chicken">
+            </div>
+
+            <div class="col-md-4">
+                <label for="countBox" class="form-label">
+                    How many results?
+                </label>
+
+                <input
+                    type="number"
+                    id="countBox"
+                    class="form-control"
+                    min="1"
+                    step="1"
+                    placeholder="e.g. 3">
+            </div>
+
+        </div>
+
+        <button
+            type="button"
+            id="searchButton"
+            class="btn btn-dark mt-3">
+            Search Meals
+        </button>
+
+        <h2 class="mt-4">Search Results</h2>
+
+        <p id="message" role="status">
+            Search for a meal to get started.
+        </p>
+
+        <div id="showArea" class="row g-4"></div>
+
+        <button
+            type="button"
+            id="showAllButton"
+            class="btn btn-dark mt-4"
+            hidden>
+            SHOW ALL
+        </button>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">
+            MIS455 Practical | Meal data from TheMealDB
+        </p>
+    </footer>
+
+</body>
+
+</html>
